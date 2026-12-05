@@ -4,7 +4,7 @@ A small character for the corner of your Windows desktop that follows your Claud
 busy while Claude works, waiting when Claude needs you, pleased when a task is done, asleep when
 nothing is happening.
 
-Download the latest version from [Releases](https://github.com/Basaltlabs-app/mote/releases/latest).
+Download the latest version from [Releases](https://github.com/getmote/mote/releases/latest).
 Mote needs [Claude Code](https://claude.com/claude-code). Everything stays on your PC; see
 [backdrop.dev/privacy](https://backdrop.dev/privacy). Help: [backdrop.dev/support](https://backdrop.dev/support).
 
